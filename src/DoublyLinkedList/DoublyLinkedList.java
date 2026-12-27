@@ -1,3 +1,5 @@
+package DoublyLinkedList;
+
 public class DoublyLinkedList {
 
     package DoublyLinkedList;
